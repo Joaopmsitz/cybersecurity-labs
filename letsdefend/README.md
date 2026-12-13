@@ -40,10 +40,10 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 
 ## Challenge Index
 
-| Challenge | Category | Result | Report |
-|---|---|---|---|
-| Investigate Web Attack | Web Attack / Log Analysis | 100% (7/7) | [Investigation Report](./challenges/investigate-web-attack.md) |
-| Phishing Email | Email Analysis / Phishing | 100% (5/5) | [Investigation Report](./challenges/phishing-email.md) |
+| Challenge | Category | Report |
+| --- | --- | --- |
+| Investigate Web Attack | Web Attack / Log Analysis | [Investigation Report](./challenges/investigate-web-attack.md) |
+| Phishing Email | Email Analysis / Phishing | [Investigation Report](./challenges/phishing-email.md) |
 
 ## Investigation Methodology
 
