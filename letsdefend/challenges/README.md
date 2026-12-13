@@ -6,10 +6,10 @@ Unlike SOC alert investigations, these exercises are documented by challenge nam
 
 ## Completed Challenges
 
-| Challenge | Category | Artifact | Result | Report |
-|---|---|---|---|---|
-| Investigate Web Attack | Web Attack / Log Analysis | `access.log` | 100% (7/7 questions) | [Investigation Report](./investigate-web-attack.md) |
-| Phishing Email | Email Analysis / Phishing | `paypal.eml` | 100% (5/5 questions) | [Investigation Report](./phishing-email.md) |
+| Challenge | Category | Artifact | Report |
+| --- | --- | --- | --- |
+| Investigate Web Attack | Web Attack / Log Analysis | `access.log` | [Investigation Report](./investigate-web-attack.md) |
+| Phishing Email | Email Analysis / Phishing | `paypal.eml` | [Investigation Report](./phishing-email.md) |
 
 ## Documentation Principles
 
