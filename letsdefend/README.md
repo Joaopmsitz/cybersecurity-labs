@@ -1,8 +1,8 @@
 # LetsDefend Investigations
 
-Central index of SOC investigation reports completed in the LetsDefend training environment.
+Central index of SOC alert investigations and hands-on challenges completed in the LetsDefend training environment.
 
-Each case is identified by its Event ID. SOC identifiers refer to detection rules and may recur across different events.
+SOC alert cases are identified by their Event IDs. SOC identifiers refer to detection rules and may recur across different events. Challenges are indexed separately by name because they do not necessarily have an Event ID.
 
 ## Documented Investigation Inventory
 
@@ -12,9 +12,11 @@ Each case is identified by its Event ID. SOC identifiers refer to detection rule
 | [Malware](./malware/README.md) | 7 |
 | [Phishing](./phishing/README.md) | 7 |
 | [Web Attacks](./web-attacks/README.md) | 2 |
-| **Total** | **17** |
+| [Challenges](./challenges/README.md) | 2 |
+| **Total SOC Alert Reports** | **17** |
+| **Total Challenge Reports** | **2** |
 
-## Case Index
+## SOC Alert Case Index
 
 | Event ID | Category | Detection Rule | Investigation |
 |---:|---|---|---|
@@ -36,6 +38,13 @@ Each case is identified by its Event ID. SOC identifiers refer to detection rule
 | 257 | Phishing | SOC282 | [Deceptive Phishing Email](./phishing/eventid257-deceptive-phishing-email.md) |
 | 316 | Phishing | SOC338 | [Lumma Stealer - ClickFix](./phishing/eventid316-lumma-stealer-clickfix.md) |
 
+## Challenge Index
+
+| Challenge | Category | Result | Report |
+|---|---|---|---|
+| Investigate Web Attack | Web Attack / Log Analysis | 100% (7/7) | [Investigation Report](./challenges/investigate-web-attack.md) |
+| Phishing Email | Email Analysis / Phishing | 100% (5/5) | [Investigation Report](./challenges/phishing-email.md) |
+
 ## Investigation Methodology
 
 1. **Alert Triage** - Review alert metadata, affected assets, and detection context.
@@ -53,6 +62,7 @@ Each case is identified by its Event ID. SOC identifiers refer to detection rule
 - MITRE ATT&CK mappings must reflect observed or sufficiently supported behavior.
 - Completed response actions must be distinguished from recommendations.
 - Platform results and analyst assessments must be documented separately when they differ.
+- Challenge reports must distinguish submitted payloads from confirmed execution or impact.
 
 ## Scope
 
