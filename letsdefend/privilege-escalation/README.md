@@ -44,6 +44,13 @@ This report separates facts supplied by the alert and playbook from vulnerabilit
 
 ## 3. Evidence Analysis
 
+### Analyst Note
+
+The LetsDefend alert contained an **empty Analyst Note** field. No additional analyst-written assessment, investigative conclusion, or response instruction was supplied in that field.
+
+Accordingly, this report does not attribute any conclusions to an analyst note. The findings below are based on the alert metadata, Endpoint Security process telemetry, terminal-history details, and the playbook feedback available in the challenge.
+
+
 ### 3.1 Alert and Endpoint Telemetry
 
 The alert's L1 note stated:
