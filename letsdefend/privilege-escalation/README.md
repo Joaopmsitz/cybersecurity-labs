@@ -24,7 +24,6 @@
 | Device Action | Allowed |
 | Investigation Result | True Positive |
 | Playbook Score | 30 (93% success rate) |
-| Analyst Note | Empty |
 
 ## 2. Investigation Overview
 
@@ -43,13 +42,6 @@ The final platform verdict was **True Positive**.
 This report separates facts supplied by the alert and playbook from vulnerability background. Details not present in the supplied evidence — such as the exact SSH account, source port, sudo package version, or container image version — are not inferred.
 
 ## 3. Evidence Analysis
-
-### Analyst Note
-
-The LetsDefend alert contained an **empty Analyst Note** field. No additional analyst-written assessment, investigative conclusion, or response instruction was supplied in that field.
-
-Accordingly, this report does not attribute any conclusions to an analyst note. The findings below are based on the alert metadata, Endpoint Security process telemetry, terminal-history details, and the playbook feedback available in the challenge.
-
 
 ### 3.1 Alert and Endpoint Telemetry
 
