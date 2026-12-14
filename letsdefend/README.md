@@ -37,7 +37,7 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 | 234 | Brute Force | SOC176 | [RDP Brute Force Detected](./brute-force/eventid234-rdp-brute-force-detected.md) |
 | 257 | Phishing | SOC282 | [Deceptive Phishing Email](./phishing/eventid257-deceptive-phishing-email.md) |
 | 316 | Phishing | SOC338 | [Lumma Stealer - ClickFix](./phishing/eventid316-lumma-stealer-clickfix.md) |
-| 319 | Privilege Escalation | SOC341 | [Local Privilege Escalation via chroot CVE-2025-32463](./privilege-escalation/eventid319-local-privilege-escalation-cve-2025-32463.md) |
+| 319 | Privilege Escalation | SOC341 | [Local Privilege Escalation via chroot CVE-2025-32463](./privilege-escalation/README.md) |
 
 ## Challenge Index
 
