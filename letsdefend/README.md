@@ -12,9 +12,10 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 | [Malware](./malware/README.md) | 7 |
 | [Privilege Escalation](./privilege-escalation/README.md) | 1 |
 | [Phishing](./phishing/README.md) | 7 |
+| [Threat Intelligence](./threat-intelligence/README.md) | 1 |
 | [Web Attacks](./web-attacks/README.md) | 3 |
 | [Challenges](./challenges/README.md) | 2 |
-| **Total Documented Reports** | **21** |
+| **Total Documented Reports** | **22** |
 
 ## SOC Alert Case Index
 
@@ -25,6 +26,7 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 | 21 | Malware | SOC104 | [Emotet Malware Detected](./malware/eventid21-emotet-malware-detected.md) |
 | 45 | Phishing | SOC114 | [Malicious Attachment Detected](./phishing/eventid45-malicious-attachment-detected.md) |
 | 52 | Phishing | SOC120 | [Internal Phishing Email](./phishing/eventid52-internal-phishing-email.md) |
+| 75 | Threat Intelligence | SOC105 | [Requested T.I. URL address - Bitly / TapScanner](./threat-intelligence/eventid75-threat-intelligence-url-analysis.md) |
 | 76 | Malware | SOC137 | [Malicious Download Attempt](./malware/eventid76-malicious-download-attempt.md) |
 | 77 | Malware | SOC138 | [Suspicious XLS File Detected](./malware/eventid77-suspicious-xls-file-detected.md) |
 | 82 | Phishing | SOC140 | [Phishing Mail - Malicious ZIP Attachment](./phishing/eventid82-phishing-malicious-zip-attachment.md) |
