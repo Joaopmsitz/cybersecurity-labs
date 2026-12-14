@@ -6,7 +6,7 @@ Documented investigations involving threat intelligence alerts, suspicious URLs,
 
 | Event ID | Detection Rule | Investigation Report | Verdict |
 |---:|---|---|---|
-| 75 | SOC105 | [Requested T.I. URL address - Bitly / TapScanner](./eventid75-threat-intelligence-url-analysis.md) | False Positive (Analyst Assessment) |
+| 75 | SOC105 | [Requested T.I. URL address - Bitly / TapScanner](./eventid75-threat-intelligence-url-analysis.md) | False Positive |
 
 ## Investigation Highlights
 
@@ -14,7 +14,7 @@ Documented investigations involving threat intelligence alerts, suspicious URLs,
 
 The user Mark requested the shortened URL https://bit.ly/TAPSCAN from the Android endpoint MarksPhone. Reputation sources returned mixed results. The supplied ANY.RUN trace showed a redirect through Yandex AppMetrica to the Google Play listing for TapScanner, while the original endpoint contained no process or terminal-history evidence of malicious execution.
 
-Hybrid Analysis returned a conflicting malicious verdict for a Windows Internet Shortcut object. The report preserves this result as an unresolved intelligence signal. The analyst assessment is False Positive / Non-Malicious Activity based on the observed redirect path and absence of confirmed endpoint compromise.
+Hybrid Analysis returned a conflicting malicious verdict for a Windows Internet Shortcut object. The conflicting result is documented as a vendor intelligence signal, but the observed redirect path and absence of confirmed endpoint compromise support the final classification of False Positive.
 
 ## Topics Covered
 
