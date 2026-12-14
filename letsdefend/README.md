@@ -12,9 +12,9 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 | [Malware](./malware/README.md) | 7 |
 | [Privilege Escalation](./privilege-escalation/README.md) | 1 |
 | [Phishing](./phishing/README.md) | 7 |
-| [Web Attacks](./web-attacks/README.md) | 2 |
+| [Web Attacks](./web-attacks/README.md) | 3 |
 | [Challenges](./challenges/README.md) | 2 |
-| **Total Documented Reports** | **19** |
+| **Total Documented Reports** | **21** |
 
 ## SOC Alert Case Index
 
@@ -33,6 +33,7 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 | 93 | Phishing | SOC146 | [Excel 4.0 Macro Phishing](./phishing/eventid93-excel-4-0-macro-phishing.md) |
 | 115 | Web Attacks | SOC165 | [SQL Injection Attempt](./web-attacks/eventid115-sql-injection-attempt.md) |
 | 116 | Web Attacks | SOC166 | [JavaScript Code Detected](./web-attacks/eventid116-javascript-code-detected.md) |
+| 320 | Web Attacks | SOC342 | [SharePoint ToolShell Exploitation - CVE-2025-53770](./web-attacks/eventid320-sharepoint-toolshell-cve-2025-53770.md) |
 | 231 | Malware | SOC205 | [Malicious Macro Execution](./malware/eventid231-malicious-macro-execution.md) |
 | 234 | Brute Force | SOC176 | [RDP Brute Force Detected](./brute-force/eventid234-rdp-brute-force-detected.md) |
 | 257 | Phishing | SOC282 | [Deceptive Phishing Email](./phishing/eventid257-deceptive-phishing-email.md) |
