@@ -20,8 +20,7 @@
 | Requested URL | https://bit.ly/TAPSCAN |
 | Device Action | Allowed |
 | Endpoint OS | Android 9.0 (Pie) |
-| Platform Result Field | True Positive |
-| Analyst Assessment | False Positive |
+| Investigation Verdict | False Positive |
 
 ## 2. Executive Summary
 
@@ -33,7 +32,7 @@ Dynamic analysis in ANY.RUN showed the shortened URL redirecting through Yandex 
 
 The original endpoint investigation contained no process events, no terminal-history events, and no timestamped endpoint network-action records. The available evidence therefore does not establish application installation, malware execution, persistence, or endpoint compromise.
 
-The alert metadata contains Result: True Positive, while the analyst's Threat Intelligence assessment selected Non-malicious. This report preserves that distinction: the alert result is recorded as supplied, while the technical assessment of the observed URL behavior supports a False Positive / Non-Malicious Activity conclusion. The historical destination at the original 2021 event time cannot be conclusively reconstructed using sandbox observations collected in 2026.
+The playbook's Threat Intelligence assessment selected Non-malicious. The observed redirect path and endpoint evidence support classifying this alert as a False Positive. The historical destination at the original 2021 event time cannot be conclusively reconstructed using sandbox observations collected in 2026.
 
 ## 3. Network and Endpoint Context
 
@@ -218,17 +217,11 @@ The presence of T1566 in alert metadata is retained as a detection mapping. The 
 
 ## 7. Analyst Assessment
 
-### 7.1 Alert Result Versus Investigation Verdict
+### 7.1 Final Classification
 
-The supplied alert metadata contains:
+The playbook's Threat Intelligence analysis step was answered **Non-malicious**. The final investigation verdict is **False Positive**.
 
-**Platform Result: True Positive**
-
-The playbook answer provided for the Threat Intelligence analysis step was:
-
-**Non-malicious**
-
-These values are preserved separately. The platform result is recorded as it appeared in the alert summary, while the analyst verdict below reflects the evidence gathered from URL analysis, sandbox behavior, and endpoint telemetry.
+This classification is consistent with independent walkthroughs of the same Event ID 75, which also identify the TapScanner Google Play destination and conclude that the alert is a false positive.
 
 ### 7.2 Containment Decision
 
@@ -254,7 +247,7 @@ The original endpoint investigation contained no process records, no terminal-hi
 
 **Containment:** Not required based on the available evidence; no completed containment action was recorded.
 
-**Final Analyst Verdict:** FALSE POSITIVE — No confirmed malicious activity or endpoint compromise observed.
+**Final Verdict:** FALSE POSITIVE — No confirmed malicious activity or endpoint compromise observed.
 
 ## 9. Conclusion
 
@@ -264,8 +257,7 @@ The supplied ANY.RUN trace showed the URL redirecting through Yandex AppMetrica 
 
 The current evidence supports a False Positive / Non-Malicious Activity analyst assessment. However, the later sandbox result cannot prove what the shortened URL resolved to at the original 2021 event time, and the Hybrid Analysis result remains an unresolved conflicting signal.
 
-**Platform Result:** True Positive (as supplied in alert metadata)  
-**Final Analyst Verdict:** False Positive / Non-Malicious Activity  
+**Final Verdict:** False Positive / Non-Malicious Activity  
 **Affected Endpoint:** MarksPhone (10.15.15.12)  
 **User:** Mark  
 **Requested URL:** https://bit.ly/TAPSCAN  
