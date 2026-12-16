@@ -45,7 +45,7 @@ The event is classified as a **True Positive unauthorized access attempt**. The 
 | Username | monica@letsdefend.io |
 | Alert Trigger | VPN Connection Detected from Unauthorized Country |
 
-The source address was identified as external and located in Vietnam in the LetsDefend enrichment. The account and destination correspond to the VPN authentication service.
+The source address was identified as external and located in Vietnam in the LetsDefend enrichment. Independent network registration identifies the address as part of a VNPT allocation announced by AS45899. The account and destination correspond to the VPN authentication service.
 
 ### 3.2 Firewall and Proxy Records
 
@@ -108,11 +108,100 @@ Because the timezone configuration and clock alignment for every source were not
 
 ## 4. Threat Intelligence and Source Assessment
 
-The LetsDefend playbook enrichment assessed `113.161.158.12` as **Malicious**, referencing AbuseIPDB, VirusTotal, and LetsDefend Threat Intelligence. The enrichment states that the address had been reported for different activity categories, including Brute Force and Web Attack.
+### 4.1 VirusTotal IP Analysis
 
-The playbook also identified the address as an external IP located in Vietnam.
+A VirusTotal lookup for `113.161.158.12` returned the following results at the time of review (**16 December 2026**):
 
-No specific reputation score, report count, or lookup timestamp was supplied in the alert evidence. This report therefore records the platform's enrichment verdict without assigning unsupported numerical reputation values.
+| Attribute | Result |
+|---|---|
+| IP Address | `113.161.158.12` |
+| VirusTotal Detection | **3 / 92** security vendors flagged the IP as malicious |
+| Community Score | `-3` |
+| Last Analysis | Displayed as 8 days before the review |
+| Network Range | `113.160.0.0/11` |
+| ASN | `AS45899` |
+| ASN Organization | VNPT Corp |
+| Country | Vietnam (`VN`) |
+| CrowdSec Behavior | SSH Bruteforce |
+
+The three vendors returning a malicious verdict were:
+
+| Security Vendor | Detection |
+|---|---|
+| BitDefender | Phishing |
+| Fortinet | Malware |
+| G-Data | Phishing |
+
+Additionally, `alphaMountain.ai` classified the IP as **Suspicious**. The other vendors shown in the supplied VirusTotal result were predominantly Clean or Unrated.
+
+The result should be interpreted precisely: three of 92 vendors marked the address malicious, with one additional Suspicious classification. This is not a vendor consensus, but it is a concrete set of negative detections. The negative community score and the CrowdSec behavior entry provide further context; neither should be treated as a standalone proof of the February VPN activity.
+
+### 4.2 CrowdSec Threat Intelligence
+
+The VirusTotal report included a CrowdSec intelligence entry identifying the behavior as **SSH Bruteforce**, with the observation displayed as approximately two years old at the time of review. The CrowdSec CTI record for the IP also identifies the `ssh:bruteforce` behavior.
+
+CrowdSec describes this behavior as activity detected against SSH services and maps its SSH brute-force scenario to MITRE ATT&CK **T1110 - Brute Force**. The behavior is relevant because it associates the same source address with credential-guessing activity against a separate remote-access service.
+
+This SSH intelligence is not evidence that SSH was used in Event 225. The observed Event 225 activity targeted the VPN service and involved repeated invalid OTP submissions. The SSH record is retained as independent historical reputation context for the source IP, not as part of the VPN event timeline.
+
+### 4.3 AbuseIPDB Report History
+
+AbuseIPDB contains a community report for `113.161.158.12`, submitted on **28 April 2024** and categorized as **Brute-Force SSH**. The report includes SSH authentication log excerpts dated **29 April 2024**, approximately 75 days after the VPN alert.
+
+The excerpt records attempts against multiple invalid usernames:
+
+| Timestamp (UTC offset as shown by source) | SSH Log Entry | Source Port | Assessment |
+|---|---|---:|---|
+| 2024-04-29 00:53:30 +04:00 | `Invalid user bgs` | 33710 | Authentication attempt using a non-existent username |
+| 2024-04-29 00:54:43 +04:00 | `Invalid user cae` | 33806 | Further invalid-username attempt |
+| 2024-04-29 00:59:38 +04:00 | `Invalid user fileuser` | 34176 | Additional invalid-username attempt |
+
+The three entries show repeated SSH authentication attempts using different usernames against the same reporting destination. AbuseIPDB classifies the submitted activity as **Brute-Force SSH**.
+
+This is a community-submitted report, not telemetry collected from Monica's endpoint or the LetsDefend VPN gateway. It supports the malicious reputation of the source IP, but it cannot establish that the same operator conducted both the April SSH activity and the February VPN attempts.
+
+### 4.4 Network Ownership and Geolocation
+
+The VirusTotal result identifies `113.161.158.12` as part of `113.160.0.0/11`, under **AS45899 (VNPT Corp)** in Vietnam. APNIC registration data identifies the broader allocation as `VNPT-VN`, registered to Vietnam Posts and Telecommunications Group. The more specific `113.161.152.0/21` range also falls within this VNPT allocation.
+
+| Attribute | Value |
+|---|---|
+| Source IP | `113.161.158.12` |
+| Country | Vietnam |
+| ASN | AS45899 |
+| Network / Organization | VNPT Corp / VNPT-VN |
+| Registered Network Range | `113.160.0.0/11` |
+| More Specific Range | `113.161.152.0/21` |
+| Registry | APNIC |
+
+The network registration confirms the provider and country associated with the address range. It does **not** identify the individual using the IP, prove the device's physical location, or imply that VNPT itself participated in the activity. IP geolocation and network registration should be used for infrastructure context, not personal attribution.
+
+### 4.5 Correlation with Event 225
+
+The intelligence findings provide additional context for the source address:
+
+- **Event-specific evidence:** `113.161.158.12` attempted to authenticate to `vpn-letsdefend.io` using `monica@letsdefend.io`; the authentication records show three `Incorrect OTP Code` results.
+- **VirusTotal:** 3/92 vendors flagged the IP as malicious; BitDefender, Fortinet, and G-Data supplied the malicious detections, while alphaMountain.ai marked it Suspicious.
+- **CrowdSec:** The address is associated with the `SSH Bruteforce` behavior.
+- **AbuseIPDB:** A report dated 28 April 2024 categorized the IP as Brute-Force SSH and included invalid-username SSH log entries from 29 April 2024.
+- **Network registration:** The address belongs to a Vietnamese allocation associated with VNPT and AS45899.
+
+The AbuseIPDB SSH report postdates Event 225 by approximately 75 days. It corroborates the later malicious reputation of the same IP but does not prove that the February VPN attempts and April SSH activity were conducted by the same person or as part of one campaign.
+
+### 4.6 Threat Intelligence Assessment
+
+**Source reputation: Malicious.**
+
+The malicious assessment is supported by the LetsDefend enrichment, VirusTotal detections, CrowdSec's SSH brute-force behavior classification, and the AbuseIPDB SSH brute-force report. The VirusTotal result is not unanimous (3/92 malicious detections), so the report preserves the exact vendor count rather than describing the IP as universally flagged.
+
+For Event 225, the reputation data strengthens the assessment that the VPN authentication attempts originated from a suspicious external source. The event's True Positive classification remains grounded in the unauthorized authentication attempt and the repeated OTP failures. The threat-intelligence findings do not establish a successful VPN session, endpoint compromise, or the attacker's identity.
+
+**Threat Intelligence References:**
+- [VirusTotal - IP address report for 113.161.158.12](https://www.virustotal.com/gui/ip-address/113.161.158.12)
+- [CrowdSec CTI - IP report for 113.161.158.12](https://app.crowdsec.net/cti/113.161.158.12)
+- [CrowdSec Hub - SSH Bruteforce detection scenario](https://app.crowdsec.net/hub/author/crowdsecurity/configurations/ssh-bf)
+- [AbuseIPDB - Public report history containing the 28 April 2024 SSH report](https://www.abuseipdb.com/user/149091?page=8)
+- [APNIC WHOIS - Network allocation for 113.161.158.12](https://wq.apnic.net/static/search.html?query=113.161.158.12)
 
 ## 5. Endpoint Investigation
 
