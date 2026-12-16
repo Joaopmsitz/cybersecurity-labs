@@ -8,11 +8,12 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 
 | Category | Reports |
 |---|---:|
-| [Brute Force](./brute-force/README.md) | 2 |
+| [Brute Force](./brute-force/README.md) | 1 |
 | [Malware](./malware/README.md) | 7 |
 | [Privilege Escalation](./privilege-escalation/README.md) | 1 |
 | [Phishing](./phishing/README.md) | 7 |
 | [Threat Intelligence](./threat-intelligence/README.md) | 1 |
+| [Unauthorized Access](./unauthorized-access/README.md) | 1 |
 | [Web Attacks](./web-attacks/README.md) | 4 |
 | [Challenges](./challenges/README.md) | 2 |
 | **Total Documented Reports** | **24** |
@@ -36,7 +37,7 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 | 115 | Web Attacks | SOC165 | [SQL Injection Attempt](./web-attacks/eventid115-sql-injection-attempt.md) |
 | 116 | Web Attacks | SOC166 | [JavaScript Code Detected](./web-attacks/eventid116-javascript-code-detected.md) |
 | 117 | Web Attacks | SOC167 | [LS Command Detected in Requested URL - False Positive](./web-attacks/eventid117-ls-command-detected-in-requested-url.md) |
-| 225 | Brute Force | SOC257 | [VPN Connection Detected from Unauthorized Country](./brute-force/eventid225-vpn-unauthorized-country.md) |
+| 225 | Unauthorized Access | SOC257 | [VPN Connection Detected from Unauthorized Country](./unauthorized-access/eventid225-vpn-unauthorized-country.md) |
 | 231 | Malware | SOC205 | [Malicious Macro Execution](./malware/eventid231-malicious-macro-execution.md) |
 | 234 | Brute Force | SOC176 | [RDP Brute Force Detected](./brute-force/eventid234-rdp-brute-force-detected.md) |
 | 257 | Phishing | SOC282 | [Deceptive Phishing Email](./phishing/eventid257-deceptive-phishing-email.md) |
