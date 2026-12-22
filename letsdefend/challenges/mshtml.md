@@ -14,6 +14,12 @@
 | Primary Vulnerability | CVE-2021-40444 |
 | Documentation Status | Reconstructed from public walkthroughs; original session outputs were not retained |
 
+
+### Completion Evidence
+
+- **Badge:** MSHTML Analyzer
+- **Completed:** July 21, 2026, 02:41 AM
+
 ## 2. Investigation Overview
 
 The challenge provides four suspicious Office documents and asks the analyst to extract malicious network indicators from each file, then identify the common vulnerability associated with the samples.
