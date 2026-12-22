@@ -52,9 +52,9 @@ The PowerShell/6.0 User-Agent is consistent with a request made by a PowerShell-
 
 ### 2. Threat-Intelligence Validation
 
-The VirusTotal report supplied during the investigation showed multiple security vendors classifying the destination IP or URL as malicious, malware-related, or phishing-related. Other vendors returned clean or unrated results.
+A VirusTotal lookup of the requested URL returned a mixed set of vendor verdicts. Several security vendors classified it as malicious, malware-related, or phishing-related, while others marked it clean or unrated.
 
-**Historical-context limitation:** the report snapshot displayed a URL-report timestamp of Oct 6, 2026, while the simulated alert is dated Jan 31, 2021. This later reputation result supports the current assessment of the indicator, but it cannot establish that the IP was already classified as malicious in January 2021.
+The VirusTotal page showed a report timestamp of **October 6, 2026**. This lookup was therefore performed well after the simulated alert on **January 31, 2021**. It provides later threat-intelligence context for assessing the indicator, but it does not establish the URL's reputation at the time of the original event.
 
 ### 3. Endpoint Process Evidence
 
