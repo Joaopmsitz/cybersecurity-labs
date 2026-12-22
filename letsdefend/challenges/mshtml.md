@@ -198,34 +198,6 @@ The exercise reinforces static analysis of malicious Office documents, IOC extra
 
 **Assessment: Four malicious document samples associated with CVE-2021-40444; successful exploitation or endpoint compromise was not independently verified.**
 
-## 10. References
-
-### Primary Lab
-
-- [LetsDefend — MSHTML: 2021's 0-Day MSHTML](https://app.letsdefend.io/challenge/mshtml)
-
-### External Challenge Walkthroughs
-
-- [LetsDefend — MSHTML Challenge Walkthrough (StumbleSec, Aug. 25, 2024)](https://stumblesec.com/posts/letsdefend-mshtml-challenge-walkthrough/)
-- [LetsDefend.io Challenge: 2021's 0-Day MSHTML (Diyar Bagis, Aug. 31, 2022)](https://medium.com/@diyarbagis/letsdefend-io-challenge-2021s-0-day-mshtml-aa763e04754)
-- [Hunting CVE-2021-40444: Deep Dive into LetsDefend's MSHTML Challenge (Benson A. Okpara, Feb. 27, 2025)](https://medium.com/@bensonokpara/hunting-cve-2021-40444-my-deep-dive-into-letsdefends-0-day-mshtml-challenge-7246c34398d4)
-
-### Vendor and Vulnerability References
-
-- [Microsoft Security Blog — Analyzing attacks that exploit CVE-2021-40444](https://www.microsoft.com/en-us/security/blog/2021/09/15/analyzing-attacks-that-exploit-the-mshtml-cve-2021-40444-vulnerability/)
-- [CVE Program — CVE-2021-40444](https://www.cve.org/CVERecord?id=CVE-2021-40444)
-- [NIST National Vulnerability Database — CVE-2021-40444](https://nvd.nist.gov/vuln/detail/cve-2021-40444)
-
-### Tools and Frameworks
-
-- [Didier Stevens Suite — zipdump.py](https://github.com/DidierStevens/DidierStevensSuite/blob/master/zipdump.py)
-- [Didier Stevens — re-search.py](https://blog.didierstevens.com/2021/02/22/re-search-py-and-custom-validations/)
-- [Didier Stevens Suite — numbers-to-string.py](https://github.com/DidierStevens/DidierStevensSuite/blob/master/numbers-to-string.py)
-- [MITRE ATT&CK — T1203: Exploitation for Client Execution](https://attack.mitre.org/techniques/T1203/)
-- [MITRE ATT&CK — T1204.002: User Execution: Malicious File](https://attack.mitre.org/techniques/T1204/002/)
-
-External walkthroughs were used to reconstruct the challenge methodology and reported answers because the original session artifacts and command outputs were not retained. They are references, not original evidence collected independently during the lab.
-
 ---
 
 [Back to LetsDefend Challenges](./README.md) · [Back to LetsDefend Investigations](../README.md)
