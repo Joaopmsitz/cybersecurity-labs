@@ -181,28 +181,6 @@ The exercise reinforces practical network-traffic analysis, TCP flag interpretat
 
 **Assessment: Network scanning activity identified; the scanner and relevant endpoints were determined. No endpoint compromise or exploitation was established.**
 
-## 10. References
-
-### Primary Lab
-
-- [LetsDefend — Port Scan Activity](https://app.letsdefend.io/challenge/port-scan-activity)
-
-### Challenge Walkthroughs
-
-- [LetsDefend Challenge: Port Scan Activity — Persecure (Sep. 29, 2022)](https://persecure.info/2022/09/29/letsdefend-challenge-port-scan-activity/)
-- [Digital Forensics and Incident Response Challenge: Port Scan Activity — Melusi Shoko (Apr. 25, 2022)](https://systemweakness.com/digital-forensics-and-incident-response-challenge-port-scan-activity-a62a5ebdb595)
-- [LetsDefend Challenge: Port Scan Activity — Oktay Acar (Oct. 21, 2026)](https://medium.com/@oktay-acar/letsdefend-challenge-port-scan-activity-be9a6a7a8cc9)
-- [LetsDefend Port Scan Activity — 1d8 GitHub walkthrough](https://github.com/1d8/ctf/blob/main/solutions/letsdefend_port_scan_activity.md)
-
-### Technical References
-
-- [MITRE ATT&CK — T1046: Network Service Discovery](https://attack.mitre.org/techniques/T1046/)
-- [Wireshark User's Guide — Display Filters](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDisplayFilterSection.html)
-- [Wireshark User's Guide — Endpoints](https://www.wireshark.org/docs/wsug_html_chunked/ChStatEndpoints.html)
-- [Wireshark User's Guide — Conversations](https://www.wireshark.org/docs/wsug_html_chunked/ChStatConversations)
-
-External walkthroughs were used to reconstruct and cross-check the analysis methodology and reported answers. They are references, not original evidence collected independently during the lab.
-
 ---
 
 [Back to LetsDefend Challenges](./README.md) · [Back to LetsDefend Investigations](../README.md)
