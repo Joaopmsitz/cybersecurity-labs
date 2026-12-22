@@ -18,6 +18,8 @@
 - **Badge:** Web Attack Investigated
 - **Completed:** January 30, 2026, 03:56 PM
 
+![LetsDefend Investigate Web Attack challenge completion screenshot](./evidence/investigate-web-attack-completion.png)
+
 ## 2. Investigation Overview
 
 The challenge involved a deep investigation of a web server access log after multiple suspicious activities were detected.

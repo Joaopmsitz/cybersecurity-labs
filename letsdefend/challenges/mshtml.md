@@ -20,6 +20,8 @@
 - **Badge:** MSHTML Analyzer
 - **Completed:** July 21, 2026, 02:41 AM
 
+![LetsDefend MSHTML challenge completion screenshot](./evidence/mshtml-completion.png)
+
 ## 2. Investigation Overview
 
 The challenge provides four suspicious Office documents and asks the analyst to extract malicious network indicators from each file, then identify the common vulnerability associated with the samples.
