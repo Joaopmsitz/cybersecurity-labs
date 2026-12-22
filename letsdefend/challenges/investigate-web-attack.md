@@ -12,6 +12,12 @@
 | Completion | 100% (7/7 questions) |
 | Investigation Verdict | True Positive - Multi-stage Web Attack Activity |
 
+
+### Completion Evidence
+
+- **Badge:** Web Attack Investigated
+- **Completed:** January 30, 2026, 03:56 PM
+
 ## 2. Investigation Overview
 
 The challenge involved a deep investigation of a web server access log after multiple suspicious activities were detected.
