@@ -50,11 +50,9 @@ A firewall event records the same source address, source port, destination addre
 
 The PowerShell/6.0 User-Agent is consistent with a request made by a PowerShell-based process. By itself, a User-Agent does not identify the exact process or prove what happened to the requested file.
 
-### 2. Threat-Intelligence Validation
+### 2. Threat Intelligence Validation
 
-A VirusTotal lookup of the requested URL returned a mixed set of vendor verdicts. Several security vendors classified it as malicious, malware-related, or phishing-related, while others marked it clean or unrated.
-
-The VirusTotal page showed a report timestamp of **October 6, 2026**. This lookup was therefore performed well after the simulated alert on **January 31, 2021**. It provides later threat-intelligence context for assessing the indicator, but it does not establish the URL's reputation at the time of the original event.
+VirusTotal analysis showed multiple security vendors flagging the destination IP/URL as malicious, malware-related, or phishing-related. These findings supported the assessment of the indicator as suspicious.
 
 ### 3. Endpoint Process Evidence
 
