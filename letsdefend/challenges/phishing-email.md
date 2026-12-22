@@ -13,6 +13,12 @@
 | Completion | 100% (5/5 questions) |
 | Investigation Verdict | True Positive - Phishing Email |
 
+
+### Completion Evidence
+
+- **Badge:** Phishing Analyzer
+- **Completed:** December 13, 2026, 09:51 PM
+
 ## 2. Investigation Overview
 
 The challenge involved investigating a suspicious email impersonating PayPal. The message was written in German and attempted to persuade the recipient to follow a link related to an alleged reward.
