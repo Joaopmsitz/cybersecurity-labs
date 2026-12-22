@@ -11,6 +11,7 @@ The focus is on practical methodology, technical analysis, investigation, and le
 | [HTB Academy](./academy/) | Structured modules, technical exercises, and cybersecurity learning paths. |
 | [Easy Machines](./easy-machines/) | Hands-on machine exercises and technical notes. |
 | [Sherlocks](./sherlocks/) | Defensive investigations, threat hunting, and digital forensics exercises. |
+| [SOC Range](./soc-range/) | SOC alert triage, network and endpoint investigation, and incident reporting exercises. |
 | [Starting Point](./startingpoint/) | Guided labs covering foundational cybersecurity skills. |
 
 ## Documentation
