@@ -15,8 +15,8 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 | [Threat Intelligence](./threat-intelligence/README.md) | 1 |
 | [Unauthorized Access](./unauthorized-access/README.md) | 1 |
 | [Web Attacks](./web-attacks/README.md) | 4 |
-| [Challenges](./challenges/README.md) | 2 |
-| **Total Documented Reports** | **24** |
+| [Challenges](./challenges/README.md) | 3 |
+| **Total Documented Reports** | **25** |
 
 ## SOC Alert Case Index
 
@@ -51,6 +51,7 @@ SOC alert cases are identified by their Event IDs. SOC identifiers refer to dete
 | --- | --- | --- |
 | Investigate Web Attack | Web Attack / Log Analysis | [Investigation Report](./challenges/investigate-web-attack.md) |
 | Phishing Email | Email Analysis / Phishing | [Investigation Report](./challenges/phishing-email.md) |
+| MSHTML — 2021's 0-Day MSHTML | Malicious Office Document Analysis | [Investigation Report](./challenges/mshtml.md) |
 
 ## Investigation Methodology
 
