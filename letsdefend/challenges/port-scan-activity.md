@@ -13,6 +13,10 @@
 | Completion | 100% (4/4 questions) |
 | Main Finding | TCP probing activity originating from `10.42.42.253` |
 
+### Completion Evidence
+
+![LetsDefend Port Scan Activity completion screenshot](./evidence/port-scan-activity-completion.png)
+
 ## 2. Investigation Overview
 
 The challenge provides a packet capture (`port_scan.pcap`) and asks the analyst to identify the source of network scanning activity, determine a host discovered during the scan, identify an Apple system by its MAC address, and identify a Windows system by its IP address.
